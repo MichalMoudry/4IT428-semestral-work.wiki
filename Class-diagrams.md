@@ -1,4 +1,3 @@
-# Class diagrams
 This wiki page contains multiple class diagrams displaying different information about the newsletter system.
 
 These are the following diagrams:
